@@ -1,7 +1,11 @@
+import Hero from "./components/Hero";
+
 export default function Home() {
   return (
-    <div>
-      <h1 className="font-geist text-6xl text-erieBlack">Hello</h1>
-    </div>
+    <main>
+      <section>
+        <Hero />
+      </section>
+    </main>
   );
 }
