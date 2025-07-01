@@ -16,57 +16,58 @@ export default function LampHero({
 }) {
   return (
     <LampContainer>
-      {/* Top paragraph */}
-      {preheading && (
-        <motion.p
-          initial={{ opacity: 0, y: -20 }}
+      <div className="relative z-50 flex flex-col items-center px-5 text-center">
+        {preheading && (
+          <motion.p
+            initial={{ opacity: 0, y: -20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.1, duration: 0.6, ease: "easeOut" }}
+            className="mb-4 text-sm font-geist-mono tracking-widest text-slate-200 uppercase"
+          >
+            {preheading}
+          </motion.p>
+        )}
+
+        <motion.h1
+          initial={{ opacity: 0.5, y: 100 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.1, duration: 0.6, ease: "easeOut" }}
-          className="mb-4 text-center text-sm font-geist-mono tracking-widest text-slate-200 uppercase"
+          transition={{
+            delay: 0.3,
+            duration: 0.8,
+            ease: "easeInOut",
+          }}
+          className="bg-gradient-to-br font-geist from-white to-celestialBlue py-4 bg-clip-text text-4xl font-medium tracking-tight text-transparent md:text-7xl"
         >
-          {preheading}
-        </motion.p>
-      )}
+          <span className="block max-w-4xl">
+            {h1?.split("\n").map((line, index) => (
+              <span key={index}>
+                {line}
+                <br />
+              </span>
+            ))}
+          </span>
+        </motion.h1>
 
-      {/* Animated heading */}
-      <motion.h1
-        initial={{ opacity: 0.5, y: 100 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{
-          delay: 0.3,
-          duration: 0.8,
-          ease: "easeInOut",
-        }}
-        className="bg-gradient-to-br font-geist from-white to-celestialBlue py-4 bg-clip-text text-center text-4xl font-medium tracking-tight text-transparent md:text-7xl"
-      >
-        <section className="max-w-4xl">
-          {h1?.split("\n").map((line, index) => (
-            <span key={index}>
-              {line}
-              <br />
-            </span>
-          ))}
-        </section>
-      </motion.h1>
+        {subtext && (
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.5, duration: 0.6, ease: "easeOut" }}
+            className="mt-6 max-w-xl font-geist-mono text-base text-slate-400 md:text-lg"
+          >
+            {subtext}
+          </motion.p>
+        )}
 
-      {/* Bottom paragraph */}
-      {subtext && (
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.5, duration: 0.6, ease: "easeOut" }}
-          className="mt-6 max-w-xl font-geist-mono text-center text-base text-slate-400 md:text-lg"
-        >
-          {subtext}
-        </motion.p>
-      )}
-
-      <MagicButton
-        title="Show my work"
-        href="#projects"
-        icon={<FaLocationArrow />}
-        position="right"
-      />
+        <div className="mt-8">
+          <MagicButton
+            title="Show my work"
+            href="#projects"
+            icon={<FaLocationArrow />}
+            position="right"
+          />
+        </div>
+      </div>
     </LampContainer>
   );
 }
@@ -85,7 +86,7 @@ export const LampContainer = ({
         className
       )}
     >
-      <div className="relative flex w-full flex-1 scale-y-125 items-center justify-center isolate z-0 ">
+      <div className="relative flex w-full flex-1 scale-y-125 -top-32 md:-top-48 lg:-top-28 items-center justify-center isolate z-0 ">
         <motion.div
           initial={{ opacity: 0.5, width: "15rem" }}
           whileInView={{ opacity: 1, width: "30rem" }}
@@ -145,7 +146,7 @@ export const LampContainer = ({
         <div className="absolute inset-auto z-40 h-44 w-full -translate-y-[12.5rem] bg-slate-950 "></div>
       </div>
 
-      <div className="relative z-50 flex -translate-y-80 flex-col items-center px-5">
+      <div className="absolute inset-0 z-50 flex items-center justify-center px-5 text-center">
         {children}
       </div>
     </div>
