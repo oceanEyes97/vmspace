@@ -1,25 +1,24 @@
 "use client";
 
-import Link from "next/link";
 import React from "react";
 
 export default function MagicButton({
   title,
   icon,
   position,
-  href,
+  handleClick,
   otherClasses,
 }: {
   title: string;
   icon: React.ReactNode;
   position: "left" | "right";
-  href: string;
+ handleClick?: () => void;
   otherClasses?: string;
 }) {
   return (
     <section className="mt-10 flex w-full max-w-lg items-center justify-center">
-      <Link
-        href={href}
+      <button
+        onClick={handleClick}
         className="relative font-geist-mono inline-flex h-12 w-full md:w-60 md:mt-10 overflow-hidden rounded-lg p-0.5 focus:outline-none"
       >
         <span className="absolute inset-[-1000%] animate-[spin_2s_linear_infinite] bg-btnBorderGradient" />
@@ -32,7 +31,7 @@ export default function MagicButton({
           {title}
           {position === "right" && icon}
         </span>
-      </Link>
+      </button>
     </section>
   );
 }

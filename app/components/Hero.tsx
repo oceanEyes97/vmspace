@@ -4,9 +4,9 @@ export default function Hero() {
   return (
     <section>
       <LampHero
-        preheading="Dynamic Web Magic with Next.js"
-        h1={`Transforming Concepts into Seamless User Experiences`}
-        subtext="Hi! I'm Vladan, a developer building ambitious UI with code, light, and polish."
+        preheading="Never Settling For Less"
+        h1={`Building Modern UI/UX Experiences For The Web`}
+        subtext="Hi! I'm Vladan, a Front End Developer | Web Designer based in Serbia."
       />
     </section>
   );
