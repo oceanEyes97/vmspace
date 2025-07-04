@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { FloatingNav } from "./components/ui/FloatingNav";
-import { FaHome } from "react-icons/fa";
+import { FloatingDock } from "./components/ui/FloatingDock";
+import VMIcon from "./components/Icon/VMIcon";
+import VMAbout from "./components/Icon/VMAbout";
+import VMProjects from "./components/Icon/VMProjects";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -29,9 +31,27 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <FloatingNav
-          navItems={[{ name: "Home", link: "/", icon: <FaHome /> }]}
-        />
+        <section className="fixed right-6 bottom-6 z-[70] flex w-full justify-end md:mx-auto md:justify-center">
+          <FloatingDock
+            items={[
+              {
+                title: "Home",
+                href: "/#home",
+                icon: <VMIcon />,
+              },
+              {
+                title: "About",
+                href: "/#about",
+                icon: <VMAbout />,
+              },
+              {
+                title: "Projects",
+                href: "/#projects",
+                icon: <VMProjects />,
+              },
+            ]}
+          />
+        </section>
         {children}
       </body>
     </html>

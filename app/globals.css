@@ -68,3 +68,8 @@
     background-image: var(--btnBorderGradient);
   }
 }
+@layer base {
+  * {
+    @apply !scroll-smooth;
+  }
+}

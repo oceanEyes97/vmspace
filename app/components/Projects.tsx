@@ -4,7 +4,7 @@ import { PinContainer } from "./ui/3DPin";
 
 export default function Projects() {
   return (
-    <section className="bg-richBlack py-20">
+    <section id="projects" className="bg-richBlack py-20">
       <div className="mx-auto max-w-7xl px-4">
         <h2 className="font-geist to-celestialBlue mb-32 bg-gradient-to-br from-white bg-clip-text text-center text-4xl font-bold tracking-tight text-transparent md:text-5xl">
           Projects I've Worked On
