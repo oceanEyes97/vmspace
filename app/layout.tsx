@@ -5,6 +5,8 @@ import { FloatingDock } from "./components/ui/FloatingDock";
 import VMIcon from "./components/Icon/VMIcon";
 import VMAbout from "./components/Icon/VMAbout";
 import VMProjects from "./components/Icon/VMProjects";
+import VMRefrence from "./components/Icon/VMRefrence";
+import VMWork from "./components/Icon/VMWork";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -48,6 +50,16 @@ export default function RootLayout({
                 title: "Projects",
                 href: "/#projects",
                 icon: <VMProjects />,
+              },
+              {
+                title: "Refrences",
+                href: "/#refrences",
+                icon: <VMRefrence />,
+              },
+              {
+                title: "Work Experience",
+                href: "/#experience",
+                icon: <VMWork />,
               },
             ]}
           />

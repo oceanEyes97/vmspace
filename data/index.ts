@@ -95,97 +95,58 @@ export const projects = [
 export const testimonials = [
   {
     quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
+      "I had the pleasure of working with Vladan during his time as a Frontend Developer at Wersirius. He is a reliable and detail-oriented developer who consistently delivers efficient code and takes initiative when faced with complex tasks. Vladan also handled tight deadlines well and remained focused under pressure. A solid team player and someone you can always count on.",
+    name: "Jovana Spasić",
+    title: "Graphic Designer",
+    avatar: "/jokaa.png",
+    link: "https://www.linkedin.com/in/jovana-spasi%C4%87-6a0483296/",
   },
   {
     quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
+      "I had the pleasure of working with Vladan on several digital projects, and I can confidently say he is a highly skilled and dependable programmer. Vladan was always proactive, solution-oriented, and collaborative, as a digital marketing specialist, I truly appreciated his responsiveness and technical expertise, which allowed us to execute campaigns smoothly and effectively. I highly recommend Vladan for any development role he would be a great asset to any team.",
+    name: "Andjela Janjić",
+    title: "Digital Marketing Specialist",
+    avatar: "/andja.jpg",
+    link: "https://www.linkedin.com/in/andjela-janjic-9825b9313/",
   },
   {
     quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-  {
-    quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-  {
-    quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-];
-
-export const companies = [
-  {
-    id: 1,
-    name: "cloudinary",
-    img: "/cloud.svg",
-    nameImg: "/cloudName.svg",
-  },
-  {
-    id: 2,
-    name: "appwrite",
-    img: "/app.svg",
-    nameImg: "/appName.svg",
-  },
-  {
-    id: 3,
-    name: "HOSTINGER",
-    img: "/host.svg",
-    nameImg: "/hostName.svg",
-  },
-  {
-    id: 4,
-    name: "stream",
-    img: "/s.svg",
-    nameImg: "/streamName.svg",
-  },
-  {
-    id: 5,
-    name: "docker.",
-    img: "/dock.svg",
-    nameImg: "/dockerName.svg",
+      "I am pleased to recommend Vladan, who worked as a Frontend Developer within our marketing department. During our cooperation, he demonstrated good technical skills and professionalism, successfully developing and maintaining multiple websites in a short timeframe. His ability to deliver high-quality results under pressure and collaborate effectively with the team made him a highly valued member of our department.",
+    name: "Sanja Savić",
+    title: "Marketing Manager",
+    avatar: "/sanjaa.png",
+    link: "https://www.linkedin.com/in/sanjasavi%C4%87/",
   },
 ];
 
 export const workExperience = [
   {
     id: 1,
-    title: "Frontend Engineer Intern",
-    desc: "Assisted in the development of a web-based platform using React.js, enhancing interactivity.",
-    className: "md:col-span-2",
-    thumbnail: "/exp1.svg",
+    title: "Frontend Developer",
+    desc: "Successfully launched multiple web applications. Proven ability to manage projects and engage collaboratively. Skilled in domain management and Google Workspace, fostering seamless communication.",
+
+    thumbnail: "/wers.png",
   },
   {
     id: 2,
-    title: "Mobile App Dev - JSM Tech",
-    desc: "Designed and developed mobile app for both iOS & Android platforms using React Native.",
-    className: "md:col-span-2", // change to md:col-span-2
-    thumbnail: "/exp2.svg",
+    title: "Angular Intern",
+    desc: "Learning Angular, RxJs, and TypeScript at Vega IT. Worked on tasks concerning Lambda Profiler Angular Front End Application.",
+    // change to md:col-span-2
+    thumbnail: "/vega.png",
   },
   {
     id: 3,
-    title: "Freelance App Dev Project",
-    desc: "Led the dev of a mobile app for a client, from initial concept to deployment on app stores.",
-    className: "md:col-span-2", // change to md:col-span-2
-    thumbnail: "/exp3.svg",
+    title: "Software Engineer",
+    desc: "I was onboarding for AEM (Adobe Experience Manager) technology.",
+    // change to md:col-span-2
+    thumbnail: "/createq.png",
   },
   {
     id: 4,
-    title: "Lead Frontend Developer",
-    desc: "Developed and maintained user-facing features using modern frontend technologies.",
-    className: "md:col-span-2",
-    thumbnail: "/exp4.svg",
+    title: "Full Stack Developer Intern",
+    desc: "I was responsible for React Front End Development of Onboarding Web Application Project, using technologies like TailwindCSS and React to build the UI.",
+
+    thumbnail: "/createq.png",
   },
 ];
 
