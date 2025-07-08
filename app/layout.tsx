@@ -25,7 +25,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "VM Space",
-  description: "Personal Frontend Developer portfolio for Vladan Mladenov",
+  description: `Hi! I'm Vladan, a Front End Developer | Web Designer based in Serbia with expertise in Next.js and Tailwind CSS.I've successfully launched multiple web applications and i have a
+  proven ability to manage projects and engage collaboratively.`,
 };
 const navLinks = [
   {
