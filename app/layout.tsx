@@ -27,6 +27,21 @@ export const metadata: Metadata = {
   title: "VM Space",
   description: `Hi! I'm Vladan, a Front End Developer | Web Designer based in Serbia with expertise in Next.js and Tailwind CSS.I've successfully launched multiple web applications and i have a
   proven ability to manage projects and engage collaboratively.`,
+  openGraph: {
+    images: [
+      {
+        url: "https://vmspace.vercel.app/opengraph-image.png",
+        width: 1200,
+        height: 630,
+        alt: "VM space default image",
+      },
+    ],
+  },
+  appleWebApp: {
+    title: "VM Space",
+    statusBarStyle: "black-translucent",
+  },
+  metadataBase: new URL("https://vmspace.vercel.app"),
 };
 const navLinks = [
   {
@@ -73,6 +88,23 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <link
+          rel="icon"
+          type="image/png"
+          href="/favicon-48x48.png"
+          sizes="48x48"
+        />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="shortcut icon" href="/favicon.ico" />
+        <link
+          rel="apple-touch-icon"
+          sizes="180x180"
+          href="/apple-touch-icon.png"
+        />
+        <meta name="mobile-web-app-capable" content="yes" />
+        <link rel="manifest" href="/site.webmanifest" />
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >

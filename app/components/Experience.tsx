@@ -1,5 +1,6 @@
 import { workExperience } from "@/data";
 import { Button } from "./ui/MovingBoarders";
+import Image from "next/image";
 
 export default function Experience() {
   return (
@@ -30,7 +31,9 @@ export default function Experience() {
               <section className="my-auto flex flex-col gap-4 p-3 py-6 md:flex-row">
                 {/* Reflective light overlay */}
                 <section className="pointer-events-none absolute inset-0 z-0 before:absolute before:inset-0 before:bg-gradient-to-tr before:from-white/10 before:via-transparent before:to-white/10" />
-                <img
+                <Image
+                  width={500}
+                  height={500}
                   src={card.thumbnail}
                   alt={card.thumbnail}
                   className="h-20 w-20 self-start md:self-center"

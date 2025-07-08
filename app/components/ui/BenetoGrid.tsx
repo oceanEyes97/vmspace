@@ -16,6 +16,7 @@ import {
   SiJavascript,
   SiTailwindcss,
 } from "react-icons/si";
+import Image from "next/image";
 export function BentoGrid({
   className,
   children,
@@ -116,15 +117,19 @@ export function BentoItem({
     >
       {/* Background images */}
       {img && (
-        <img
+        <Image
           src={img}
+          width={500}
+          height={500}
           alt="main"
           className="absolute inset-0 z-0 h-full w-full object-cover opacity-60"
         />
       )}
       {spareImg && (
-        <img
+        <Image
           src={spareImg}
+          width={500}
+          height={500}
           alt="overlay"
           className={cn(
             id === 5

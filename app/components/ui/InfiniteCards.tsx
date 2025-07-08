@@ -1,6 +1,7 @@
 "use client";
 
 import { cn } from "@/utils/cn";
+import Image from "next/image";
 import React, { useEffect, useState } from "react";
 
 export const InfiniteMovingCards = ({
@@ -105,7 +106,9 @@ export const InfiniteMovingCards = ({
               </span>
               <div className="hover:via-trasparent relative z-20 mt-6 flex cursor-pointer items-center gap-3 rounded-xl p-1 hover:bg-gradient-to-r hover:from-transparent hover:to-white/5">
                 {item.avatar && (
-                  <img
+                  <Image
+                    width={500}
+                    height={500}
                     src={item.avatar}
                     alt={item.name}
                     className="h-10 w-10 rounded-full border border-white/20 object-cover"
