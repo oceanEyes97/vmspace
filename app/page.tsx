@@ -1,6 +1,7 @@
 import Experience from "./components/Experience";
 import Grid from "./components/Grid";
 import Hero from "./components/Hero";
+import Process from "./components/Process";
 import Projects from "./components/Projects";
 import Refrences from "./components/Refrences";
 
@@ -13,6 +14,7 @@ export default function Home() {
         <Projects />
         <Refrences />
         <Experience />
+        <Process />
       </section>
     </main>
   );

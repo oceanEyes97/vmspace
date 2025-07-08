@@ -161,7 +161,7 @@ export function BentoItem({
         )}
       >
         {title && (
-          <h3 className="z-10 text-lg leading-snug font-bold text-white md:text-xl lg:text-2xl">
+          <h3 className="font-geist z-10 text-lg leading-snug font-bold text-white md:text-xl lg:text-2xl">
             {title}
           </h3>
         )}

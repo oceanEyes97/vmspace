@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { FloatingDock } from "./components/ui/FloatingDock";
-import VMIcon from "./components/Icon/VMIcon";
-import VMAbout from "./components/Icon/VMAbout";
-import VMProjects from "./components/Icon/VMProjects";
-import VMRefrence from "./components/Icon/VMRefrence";
-import VMWork from "./components/Icon/VMWork";
+import {
+  VMAbout,
+  VMIcon,
+  VMProcess,
+  VMProjects,
+  VMRefrence,
+  VMWork,
+} from "./components/Icon/VMIcons";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -60,6 +63,11 @@ export default function RootLayout({
                 title: "Work Experience",
                 href: "/#experience",
                 icon: <VMWork />,
+              },
+              {
+                title: "My Process",
+                href: "/#process",
+                icon: <VMProcess />,
               },
             ]}
           />
