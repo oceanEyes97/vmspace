@@ -4,12 +4,14 @@ import "./globals.css";
 import { FloatingDock } from "./components/ui/FloatingDock";
 import {
   VMAbout,
+  VMContact,
   VMIcon,
   VMProcess,
   VMProjects,
   VMRefrence,
   VMWork,
 } from "./components/Icon/VMIcons";
+import Footer from "./components/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,6 +27,43 @@ export const metadata: Metadata = {
   title: "VM Space",
   description: "Personal Frontend Developer portfolio for Vladan Mladenov",
 };
+const navLinks = [
+  {
+    title: "Home",
+    href: "/#home",
+    icon: <VMIcon />,
+  },
+  {
+    title: "About",
+    href: "/#about",
+    icon: <VMAbout />,
+  },
+  {
+    title: "Projects",
+    href: "/#projects",
+    icon: <VMProjects />,
+  },
+  {
+    title: "Refrences",
+    href: "/#refrences",
+    icon: <VMRefrence />,
+  },
+  {
+    title: "Work Experience",
+    href: "/#experience",
+    icon: <VMWork />,
+  },
+  {
+    title: "My Process",
+    href: "/#process",
+    icon: <VMProcess />,
+  },
+  {
+    title: "Reach Out",
+    href: "/#contact",
+    icon: <VMContact />,
+  },
+];
 
 export default function RootLayout({
   children,
@@ -37,42 +76,10 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <section className="fixed right-6 bottom-6 z-[70] flex w-full justify-end md:mx-auto md:justify-center">
-          <FloatingDock
-            items={[
-              {
-                title: "Home",
-                href: "/#home",
-                icon: <VMIcon />,
-              },
-              {
-                title: "About",
-                href: "/#about",
-                icon: <VMAbout />,
-              },
-              {
-                title: "Projects",
-                href: "/#projects",
-                icon: <VMProjects />,
-              },
-              {
-                title: "Refrences",
-                href: "/#refrences",
-                icon: <VMRefrence />,
-              },
-              {
-                title: "Work Experience",
-                href: "/#experience",
-                icon: <VMWork />,
-              },
-              {
-                title: "My Process",
-                href: "/#process",
-                icon: <VMProcess />,
-              },
-            ]}
-          />
+          <FloatingDock items={navLinks} />
         </section>
         {children}
+        <Footer />
       </body>
     </html>
   );

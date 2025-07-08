@@ -20,6 +20,7 @@
     #0598ce 50%,
     white 100%
   );
+  --footer-grid-bg: url("/footer-grid.svg");
   --animate-first: moveVertical 30s ease infinite;
   --animate-second: moveInCircle 20s reverse infinite;
   --animate-third: moveInCircle 40s linear infinite;
@@ -74,6 +75,12 @@
 @layer utilities {
   .bg-btnBorderGradient {
     background-image: var(--btnBorderGradient);
+  }
+  .bg-footer-grid {
+    background-image: var(--footer-grid-bg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
   }
 }
 @layer base {

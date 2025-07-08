@@ -1,3 +1,5 @@
+import { FaInstagram, FaLinkedin, FaEnvelope } from "react-icons/fa6";
+
 export const navItems = [
   { name: "About", link: "#about" },
   { name: "Projects", link: "#projects" },
@@ -153,14 +155,17 @@ export const workExperience = [
 export const socialMedia = [
   {
     id: 1,
-    img: "/git.svg",
+    icon: FaInstagram,
+    link: "https://www.instagram.com/ocean_eyes_97", // ✅ replace with your handle
   },
   {
     id: 2,
-    img: "/twit.svg",
+    icon: FaLinkedin,
+    link: "https://www.linkedin.com/in/vladan-mladenov/", // ✅ replace with your LinkedIn
   },
   {
     id: 3,
-    img: "/link.svg",
+    icon: FaEnvelope,
+    link: "mailto:vladan.mladenov@gmail.com", // ✅ email icon = mailto
   },
 ];
