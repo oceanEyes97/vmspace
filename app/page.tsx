@@ -1,7 +1,21 @@
+import Experience from "./components/Experience";
+import Grid from "./components/Grid";
+import Hero from "./components/Hero";
+import Process from "./components/Process";
+import Projects from "./components/Projects";
+import Refrences from "./components/Refrences";
+
 export default function Home() {
   return (
-    <div>
-      <h1 className="font-geist text-6xl text-erieBlack">Hello</h1>
-    </div>
+    <main>
+      <section className="overflow-clip">
+        <Hero />
+        <Grid />
+        <Projects />
+        <Refrences />
+        <Experience />
+        <Process />
+      </section>
+    </main>
   );
 }
