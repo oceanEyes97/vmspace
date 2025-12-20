@@ -43,7 +43,7 @@ export const gridItems = [
   },
   {
     id: 5,
-    title: "What i'm currently working on",
+    title: "What I'm currently working on",
     description: "Designing and developing the UI/UX in Figma for a client.",
     className: "",
     img: "",

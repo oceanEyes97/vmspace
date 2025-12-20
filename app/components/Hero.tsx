@@ -6,7 +6,7 @@ export default function Hero() {
       <LampHero
         preheading="Never Settling For Less"
         h1={`Building Modern UI/UX Experiences For The Web`}
-        subtext="Hi! I'm Vladan, a Front End Developer | Web Designer based in Serbia."
+        subtext="Spinning up your next digital reality."
       />
     </section>
   );
